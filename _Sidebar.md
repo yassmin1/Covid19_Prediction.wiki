@@ -1,3 +1,3 @@
-# *** Notebooks**
-# *** Presentation**
-# *** Report**
+# Notebooks
+# Presentation
+# Report
